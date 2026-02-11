@@ -7,8 +7,8 @@ Desenvolvedor em formação e apaixonado por tecnologia, com foco em transformar
 ### Sobre mim
 
 * 🔭 **Estou me aprimorando em:** **Orientação a Objetos com Java**, **Spring Boot** e **Linux**.
-* 🌱 **Estou aprofundando meus estudos em:** Análise de Sistemas e Arquitetura de Software.
-* 💻 **Minha formação:** Cursando o 6º termo de **Sistemas de Informação** na FIPP-UNOESTE.
+* 🌱 **Estou aprofundando meus estudos em:** Desenvolvimento de software Web, com foco em APIs e Web Services.
+* 💻 **Minha formação:** Cursando o 7º termo de **Sistemas de Informação** na FIPP-UNOESTE.
 * 💡 **Meus interesses:** Modelagem e desenvolvimento de sistemas orientados a objetos, arquitetura de software e Inteligência Artificial, buscando criar soluções que impactem positivamente as pessoas.
 * 🚀 **Experiência em outras áreas:** Possuo vivência em vendas e leciono música, o que me proporcionou valiosas habilidades de comunicação, didática e relacionamento interpessoal.
 
@@ -26,14 +26,14 @@ Desenvolvedor em formação e apaixonado por tecnologia, com foco em transformar
 #### ⚙️ Back-end, Linguagens e Frameworks
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,swift,spring,dotnet" />
+    <img src="https://skillicons.dev/icons?i=java,spring,cs,dotnet,swift" />
   </a>
 </p>
 
 #### 🌐 Front-end
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css" />
+    <img src="https://skillicons.dev/icons?i=html,css,js" />
   </a>
 </p>
 
@@ -42,6 +42,8 @@ Desenvolvedor em formação e apaixonado por tecnologia, com foco em transformar
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=mysql,postgres" />
   </a>
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
 </p>
 
 #### 🛠️ Ferramentas de Desenvolvimento
