@@ -8,7 +8,7 @@ Desenvolvedor em formação e apaixonado por tecnologia, com foco em transformar
 
 * 🔭 **Estou me aprimorando em:** **Orientação a Objetos com Java**, **Spring Boot** e **Linux**.
 * 🌱 **Estou aprofundando meus estudos em:** Desenvolvimento de software Web, com foco em APIs e Web Services.
-* 💻 **Minha formação:** Cursando o 7º termo de **Sistemas de Informação** na FIPP-UNOESTE.
+* 💻 **Minha formação:** Cursando o 8º termo de **Sistemas de Informação** na FIPP-UNOESTE.
 * 💡 **Meus interesses:** Modelagem e desenvolvimento de sistemas orientados a objetos, arquitetura de software e Inteligência Artificial, buscando criar soluções que impactem positivamente as pessoas.
 * 🚀 **Experiência em outras áreas:** Possuo vivência em vendas e leciono música, o que me proporcionou valiosas habilidades de comunicação, didática e relacionamento interpessoal.
 
