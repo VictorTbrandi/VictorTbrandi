@@ -6,7 +6,7 @@
 
 <p align="left">
   <a href="https://www.linkedin.com/in/victor-brandi/"><img src="https://img.shields.io/badge/LinkedIn-Victor%20Brandi-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:victorterrenguibrandi@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="E-mail"></a>
+  <a href="mailto:victorterrenguibrand@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="E-mail"></a>
   <img src="https://img.shields.io/badge/Presidente%20Venceslau-SP-526779?style=flat-square" alt="Presidente Venceslau, SP">
 </p>
 
@@ -110,5 +110,5 @@ Também estudo inglês e busco aprimorar continuamente minhas competências inte
 
 Estou aberto a oportunidades de desenvolvimento back-end Java e a conexões com profissionais da área de tecnologia.
 
-[LinkedIn](https://www.linkedin.com/in/victor-brandi/) · [E-mail](mailto:victorterrenguibrandi@gmail.com) · [Instagram](https://www.instagram.com/victor.t_brandi)
+[LinkedIn](https://www.linkedin.com/in/victor-brandi/) · [E-mail](mailto:victorterrenguibrand@gmail.com) · [Instagram](https://www.instagram.com/victor.t_brandi)
 
