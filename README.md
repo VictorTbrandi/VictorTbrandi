@@ -20,17 +20,19 @@ Atualmente, dedico meus estudos ao aprofundamento em Java, orientação a objeto
 
 ## Projetos em destaque
 
-### Barber Connect — Sistema de gestão para barbearias
+### [Barber Connect — Sistema de gestão para barbearias](https://github.com/VictorTbrandi/barber-connect-portfolio)
 
-![Projeto pessoal](https://img.shields.io/badge/Projeto-pessoal-136CA6?style=flat-square) ![Código privado](https://img.shields.io/badge/C%C3%B3digo-privado-526779?style=flat-square)
+![Projeto de estágio](https://img.shields.io/badge/Projeto-est%C3%A1gio-136CA6?style=flat-square) ![Código privado](https://img.shields.io/badge/C%C3%B3digo-privado-526779?style=flat-square)
 
-Meu principal projeto de desenvolvimento de software: uma solução composta por um back-end e duas aplicações front-end, destinadas à gestão da barbearia e à experiência de seus clientes.
+Meu principal projeto de desenvolvimento de software, realizado no contexto do estágio: uma solução composta por um back-end e duas aplicações front-end, destinadas à gestão da barbearia e à experiência de seus clientes.
 
 - Levantamento de requisitos, documentação técnica e modelagem de classes e banco de dados.
 - Desenvolvimento de funcionalidades de agendamento, assinaturas, comandas, comprovantes e fluxo de caixa.
-- Aplicação de regras de negócio e organização da solução em módulos.
+- Aplicação de regras de negócio, integração das interfaces e implantação em nuvem.
 
-**Tecnologias e conceitos:** `Java` `Spring Boot` `APIs REST` `SQL` `UML` `Engenharia de requisitos`
+**Stack:** `Java 21` `Spring Boot` `Spring Data JPA` `Spring Security` `MySQL` `Flyway` `React` `Docker Compose` `OCI`
+
+[Explorar arquitetura, demonstração e estudo de caso →](https://github.com/VictorTbrandi/barber-connect-portfolio)
 
 <sub>O código-fonte do projeto está em repositórios privados.</sub>
 
